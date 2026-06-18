@@ -1,0 +1,8 @@
+.env
+storage_state.json
+screenshots/
+tls_bot.log
+__pycache__/
+*.pyc
+.venv/
+venv/
