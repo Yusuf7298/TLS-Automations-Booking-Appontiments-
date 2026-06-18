@@ -18,7 +18,7 @@ A Python-based automation system built with Playwright for monitoring appointmen
 
 ## Tech Stack
 
-* Python 3.11+
+* Python 3.14.5
 * Playwright
 * Firefox Browser Automation
 * Telegram Bot API
