@@ -206,6 +206,8 @@ class TLSContactBot:
                     logger.info("Cloudflare verification completed. Resuming.")
                 else:
                     break
+            except FatalBotError:
+                raise
             except Exception:
                 break
 
@@ -397,6 +399,7 @@ class TLSContactBot:
             pass
 
         if email_input.count() == 0 or not email_input.first.is_visible():
+            self._wait_for_cloudflare()
             logger.info("No login form detected; assuming existing session is still valid.")
             self._logged_in = True
             logger.debug("Exiting login()")
